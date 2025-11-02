@@ -16,7 +16,7 @@
     "async": "*",
     "mongo-ton": ">=0.0.2",
     "ton": ">=0.0.2",
-    "uglify-js": "1.x.x",
+    "uglify-js": "3.x.x",
     "mongodb": "*"
   },
   "optionalDependencies": {
